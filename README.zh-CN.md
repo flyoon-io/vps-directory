@@ -47,21 +47,21 @@
 
 | 地区 | 商家数 | 收录套餐 | 确认有货 | 最低月价（美元） | 实时指南 |
 | --- | --- | --- | --- | --- | --- |
-| US-West | 40 | 916 | 203 | $1.75 | [查看](https://flyoon.io/vps/us-west) |
-| US-East | 25 | 562 | 124 | $1.75 | [查看](https://flyoon.io/vps/us-east) |
-| JP | 25 | 458 | 108 | $2.21 | [查看](https://flyoon.io/vps/jp) |
-| SG | 24 | 457 | 114 | $1.41 | [查看](https://flyoon.io/vps/sg) |
-| DE | 23 | 429 | 116 | $1.34 | [查看](https://flyoon.io/vps/de) |
+| US-West | 40 | 916 | 204 | $1.75 | [查看](https://flyoon.io/vps/us-west) |
+| US-East | 25 | 562 | 127 | $1.75 | [查看](https://flyoon.io/vps/us-east) |
+| JP | 25 | 458 | 106 | $2.21 | [查看](https://flyoon.io/vps/jp) |
+| SG | 24 | 457 | 113 | $1.41 | [查看](https://flyoon.io/vps/sg) |
+| DE | 23 | 430 | 115 | $1.34 | [查看](https://flyoon.io/vps/de) |
 | US-Central | 15 | 402 | 83 | $1.34 | [查看](https://flyoon.io/vps/us-central) |
-| NL | 19 | 397 | 73 | $2.00 | [查看](https://flyoon.io/vps/nl) |
-| GB | 20 | 363 | 84 | $1.34 | [查看](https://flyoon.io/vps/gb) |
+| NL | 19 | 397 | 72 | $2.00 | [查看](https://flyoon.io/vps/nl) |
+| GB | 20 | 363 | 83 | $1.34 | [查看](https://flyoon.io/vps/gb) |
 | HK | 21 | 311 | 176 | $1.95 | [查看](https://flyoon.io/vps/hk) |
 | AU | 14 | 295 | 21 | $2.99 | [查看](https://flyoon.io/vps/au) |
-| CA | 11 | 245 | 19 | $2.99 | [查看](https://flyoon.io/vps/ca) |
-| SE | 7 | 191 | 14 | $3.21 | [查看](https://flyoon.io/vps/se) |
-| IN | 5 | 175 | 10 | $3.37 | [查看](https://flyoon.io/vps/in) |
-| ES | 6 | 168 | 8 | $3.21 | [查看](https://flyoon.io/vps/es) |
-| PL | 7 | 153 | 10 | $2.99 | [查看](https://flyoon.io/vps/pl) |
+| CA | 11 | 245 | 18 | $2.99 | [查看](https://flyoon.io/vps/ca) |
+| SE | 7 | 191 | 13 | $3.21 | [查看](https://flyoon.io/vps/se) |
+| IN | 5 | 175 | 9 | $3.37 | [查看](https://flyoon.io/vps/in) |
+| ES | 6 | 168 | 7 | $3.21 | [查看](https://flyoon.io/vps/es) |
+| PL | 7 | 153 | 9 | $2.99 | [查看](https://flyoon.io/vps/pl) |
 
 ## 热门商家对比
 
@@ -121,7 +121,7 @@
 | [LiteServer](https://flyoon.io/vendors/liteserver) | 2007 | — | 无 | 6 | 45 | $3.03 | [llms](https://flyoon.io/llms/vendors/liteserver) |
 | [Misaka](https://flyoon.io/vendors/misaka) | 2017 | — | 无 | 6 | 325 | $6.00 | [llms](https://flyoon.io/llms/vendors/misaka) |
 | [Netcup](https://flyoon.io/vendors/netcup) | 2008 | Anexia | 无 | 0 | 71 | $9.28 | [llms](https://flyoon.io/llms/vendors/netcup) |
-| [OVHcloud](https://flyoon.io/vendors/ovhcloud) | 1999 | — | 无 | 51 | 16 | $4.07 | [llms](https://flyoon.io/llms/vendors/ovhcloud) |
+| [OVHcloud](https://flyoon.io/vendors/ovhcloud) | 1999 | — | 无 | 51 | 16 | $7.71 | [llms](https://flyoon.io/llms/vendors/ovhcloud) |
 | [RackNerd](https://flyoon.io/vendors/racknerd) | 2019 | — | 无 | 56 | 25 | $1.83 | [llms](https://flyoon.io/llms/vendors/racknerd) |
 | [RamNode](https://flyoon.io/vendors/ramnode) | 2012 | InMotion Hosting | 无 | 3 | 27 | $2.00 | [llms](https://flyoon.io/llms/vendors/ramnode) |
 | [RFCHost](https://flyoon.io/vendors/rfchost) | 2014 | — | 无 | 0 | 20 | $13.99 | [llms](https://flyoon.io/llms/vendors/rfchost) |
