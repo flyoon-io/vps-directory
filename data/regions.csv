@@ -1,13 +1,13 @@
 region_key,slug,plan_count,in_stock_count,vendor_count,min_monthly_usd,guide_url,llms_markdown_url
-US-West,us-west,916,204,40,1.75,https://flyoon.io/vps/us-west,https://flyoon.io/llms/vps/us-west
-US-East,us-east,562,127,25,1.75,https://flyoon.io/vps/us-east,https://flyoon.io/llms/vps/us-east
-JP,jp,458,106,25,2.21,https://flyoon.io/vps/jp,https://flyoon.io/llms/vps/jp
-SG,sg,457,113,24,1.41,https://flyoon.io/vps/sg,https://flyoon.io/llms/vps/sg
-DE,de,430,115,23,1.34,https://flyoon.io/vps/de,https://flyoon.io/llms/vps/de
-US-Central,us-central,402,83,15,1.34,https://flyoon.io/vps/us-central,https://flyoon.io/llms/vps/us-central
+US-West,us-west,916,203,40,1.75,https://flyoon.io/vps/us-west,https://flyoon.io/llms/vps/us-west
+US-East,us-east,562,121,25,1.75,https://flyoon.io/vps/us-east,https://flyoon.io/llms/vps/us-east
+JP,jp,458,105,25,2.21,https://flyoon.io/vps/jp,https://flyoon.io/llms/vps/jp
+SG,sg,458,109,24,1.41,https://flyoon.io/vps/sg,https://flyoon.io/llms/vps/sg
+DE,de,416,112,23,1.34,https://flyoon.io/vps/de,https://flyoon.io/llms/vps/de
+US-Central,us-central,402,79,15,1.34,https://flyoon.io/vps/us-central,https://flyoon.io/llms/vps/us-central
 NL,nl,397,72,19,2.00,https://flyoon.io/vps/nl,https://flyoon.io/llms/vps/nl
 GB,gb,363,83,20,1.34,https://flyoon.io/vps/gb,https://flyoon.io/llms/vps/gb
-HK,hk,311,176,21,1.95,https://flyoon.io/vps/hk,https://flyoon.io/llms/vps/hk
+HK,hk,311,175,21,1.95,https://flyoon.io/vps/hk,https://flyoon.io/llms/vps/hk
 AU,au,295,21,14,2.99,https://flyoon.io/vps/au,https://flyoon.io/llms/vps/au
 CA,ca,245,18,11,2.99,https://flyoon.io/vps/ca,https://flyoon.io/llms/vps/ca
 SE,se,191,13,7,3.21,https://flyoon.io/vps/se,https://flyoon.io/llms/vps/se
@@ -15,7 +15,7 @@ IN,in,175,9,5,3.37,https://flyoon.io/vps/in,https://flyoon.io/llms/vps/in
 ES,es,168,7,6,3.21,https://flyoon.io/vps/es,https://flyoon.io/llms/vps/es
 PL,pl,153,9,7,2.99,https://flyoon.io/vps/pl,https://flyoon.io/llms/vps/pl
 FR,fr,150,13,5,5.00,https://flyoon.io/vps/fr,https://flyoon.io/llms/vps/fr
-BR,br,117,7,4,5.00,https://flyoon.io/vps/br,https://flyoon.io/llms/vps/br
+BR,br,116,7,4,5.00,https://flyoon.io/vps/br,https://flyoon.io/llms/vps/br
 KR,kr,108,14,5,5.00,https://flyoon.io/vps/kr,https://flyoon.io/llms/vps/kr
 ZA,za,90,11,3,5.00,https://flyoon.io/vps/za,https://flyoon.io/llms/vps/za
 MX,mx,86,1,2,5.00,https://flyoon.io/vps/mx,https://flyoon.io/llms/vps/mx
@@ -29,7 +29,7 @@ FI,fi,46,0,2,3.21,https://flyoon.io/vps/fi,https://flyoon.io/llms/vps/fi
 AT,at,43,10,4,4.00,https://flyoon.io/vps/at,https://flyoon.io/llms/vps/at
 ID,id,41,2,2,5.00,https://flyoon.io/vps/id,https://flyoon.io/llms/vps/id
 DK,dk,38,0,2,3.21,https://flyoon.io/vps/dk,https://flyoon.io/llms/vps/dk
-CH,ch,37,6,4,4.00,https://flyoon.io/vps/ch,https://flyoon.io/llms/vps/ch
+CH,ch,37,5,4,4.00,https://flyoon.io/vps/ch,https://flyoon.io/llms/vps/ch
 MY,my,24,2,2,2.99,https://flyoon.io/vps/my,https://flyoon.io/llms/vps/my
 IE,ie,12,0,2,4.98,https://flyoon.io/vps/ie,https://flyoon.io/llms/vps/ie
 TR,tr,9,1,2,2.08,https://flyoon.io/vps/tr,https://flyoon.io/llms/vps/tr
@@ -37,7 +37,7 @@ VN,vn,9,2,2,8.72,https://flyoon.io/vps/vn,https://flyoon.io/llms/vps/vn
 BE,be,8,0,2,4.98,https://flyoon.io/vps/be,https://flyoon.io/llms/vps/be
 CZ,cz,8,4,2,15.00,https://flyoon.io/vps/cz,https://flyoon.io/llms/vps/cz
 AE,ae,7,1,2,16.23,https://flyoon.io/vps/ae,https://flyoon.io/llms/vps/ae
-RO,ro,7,4,2,15.00,https://flyoon.io/vps/ro,https://flyoon.io/llms/vps/ro
+RO,ro,7,3,2,15.00,https://flyoon.io/vps/ro,https://flyoon.io/llms/vps/ro
 PH,ph,6,6,2,9.98,https://flyoon.io/vps/ph,https://flyoon.io/llms/vps/ph
 GR,gr,5,2,1,15.00,https://flyoon.io/vps/gr,https://flyoon.io/llms/vps/gr
 HR,hr,5,4,1,15.00,https://flyoon.io/vps/hr,https://flyoon.io/llms/vps/hr
