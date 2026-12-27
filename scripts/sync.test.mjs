@@ -5,7 +5,8 @@ import path from 'node:path'
 import { beforeEach, test } from 'node:test'
 import { sync } from './sync.mjs'
 
-const endpoint = 'https://api.flyoon.io/api/v1/catalog-index'
+const endpoint = 'https://flyoon.io/mcp'
+const uri = 'flyoon://catalog-index'
 const vendor = {
   slug: 'dmit', name: 'DMIT', founded_year: 2018, operating_years: 8,
   parent_vendor_slug: null, parent_vendor_name: null, ownership_changed: false,
@@ -31,8 +32,15 @@ function fixture() {
   }
 }
 
+function envelope(data) {
+  return {
+    jsonrpc: '2.0', id: 1,
+    result: { contents: [{ uri, text: JSON.stringify(data) }] },
+  }
+}
+
 beforeEach(async t => {
-  t.mock.method(globalThis, 'fetch', async () => Response.json(fixture()))
+  t.mock.method(globalThis, 'fetch', async () => Response.json(envelope(fixture())))
   t.mock.method(console, 'error', () => {})
   t.dir = await mkdtemp(path.join(os.tmpdir(), 'flyoon-'))
   t.after(() => rm(t.dir, { recursive: true, force: true }))
@@ -46,10 +54,15 @@ test('one request generates six repeatable files from a sorted snapshot', async 
   assert.equal(fetch.mock.callCount(), 1)
   const [url, options] = fetch.mock.calls[0].arguments
   assert.equal(url, endpoint)
-  assert.equal(options.redirect, 'manual')
+  assert.equal(options.method, 'POST')
+  assert.equal(options.redirect, 'error')
+  assert.deepEqual(JSON.parse(options.body), {
+    jsonrpc: '2.0', id: 1, method: 'resources/read', params: { uri },
+  })
   assert.ok(options.signal instanceof AbortSignal)
   assert.deepEqual(options.headers, {
-    Accept: 'application/json', 'User-Agent': 'flyoon-vps-directory-sync/1.0',
+    'Content-Type': 'application/json', Accept: 'application/json',
+    'MCP-Protocol-Version': '2025-03-26', 'User-Agent': 'flyoon-vps-directory-sync/1.0',
   })
 
   const files = ['data/catalog-index.json', 'data/vendors.csv', 'data/network-lines.csv',
@@ -78,7 +91,11 @@ test('one request generates six repeatable files from a sorted snapshot', async 
   assert.match(zh, /联通 9929/)
   assert.match(zh, /AI Agent 与大模型直读入口/)
   assert.match(zh, /全量 VPS 商家信用与套餐索引/)
+  assert.ok(en.includes('(https://flyoon.io/en/docs/mcp)'))
+  assert.ok(zh.includes('(https://flyoon.io/docs/mcp)'))
   for (const doc of [en, zh]) {
+    assert.ok(doc.includes(`(${endpoint})`))
+    assert.ok(doc.includes('(https://github.com/flyoon-io/flyoon-mcp)'))
     assert.ok(doc.split('\n')[2].includes('[Telegram](https://t.me/FlyoonOfficial)'))
     assert.doesNotMatch(doc, /Fly\.io/i)
     const lineage = doc.split(/## (?:Parent-Child|子母品牌与近 5 年运营方变更)/)[1].split('##')[0]
@@ -97,7 +114,7 @@ test('one request generates six repeatable files from a sorted snapshot', async 
   }
 
   for (const rows of [data.vendors, data.lines, data.regions]) rows.reverse()
-  fetch.mock.mockImplementation(async () => Response.json(data))
+  fetch.mock.mockImplementation(async () => Response.json(envelope(data)))
   assert.equal(await sync(t.dir), 0)
   assert.deepEqual(await Promise.all(files.map(t.read)), first)
 })
@@ -109,7 +126,7 @@ test('escape CSV, Markdown and URL path segments without changing JSON', async t
     parent_vendor_slug: '-owner', min_monthly_usd_cents: null }]
   data.lines = [group('a|[b]\nc', 1, 0)]
   data.regions = [group('bad/key', 2)]
-  fetch.mock.mockImplementation(async () => Response.json(data))
+  fetch.mock.mockImplementation(async () => Response.json(envelope(data)))
   assert.equal(await sync(t.dir), 0)
 
   const csv = await t.read('data/vendors.csv')
@@ -130,7 +147,7 @@ test('escape CSV, Markdown and URL path segments without changing JSON', async t
 test('only the top 15 regions appear in the guides, with UTF-16 code unit ordering for ties', async t => {
   const regions = Array.from({ length: 16 }, (_, n) => group('R' + n, n + 1))
   const lines = ['😀', '\uE000', 'a', 'Z'].map(key => group(key, 1))
-  fetch.mock.mockImplementation(async () => Response.json({ ...fixture(), regions, lines }))
+  fetch.mock.mockImplementation(async () => Response.json(envelope({ ...fixture(), regions, lines })))
   assert.equal(await sync(t.dir), 0)
   const data = JSON.parse(await t.read('data/catalog-index.json'))
   assert.deepEqual(data.lines.map(row => row.key), ['Z', 'a', '😀', '\uE000'])
@@ -144,7 +161,7 @@ test('only the top 15 regions appear in the guides, with UTF-16 code unit orderi
 
 test('Other and multi regions have no guide slugs or links regardless of case', async t => {
   const regions = [group('Other', 1), group('multi', 1)]
-  fetch.mock.mockImplementation(async () => Response.json({ ...fixture(), regions }))
+  fetch.mock.mockImplementation(async () => Response.json(envelope({ ...fixture(), regions })))
   assert.equal(await sync(t.dir), 0)
   const csv = await t.read('data/regions.csv')
   assert.ok(csv.endsWith('Other,,1,1,1,0.99,,\r\nmulti,,1,1,1,0.99,,\r\n'))
@@ -161,7 +178,7 @@ test('UTC snapshot counts own plans once and shows child plans and parent names'
       child_plan_count: 39, min_monthly_usd_cents: 500 },
     { ...vendor, parent_vendor_name: 'Parent', active_plan_count: 39, min_monthly_usd_cents: 500 },
   ]
-  fetch.mock.mockImplementation(async () => Response.json(data))
+  fetch.mock.mockImplementation(async () => Response.json(envelope(data)))
   assert.equal(await sync(t.dir), 0)
   const en = await t.read('README.md')
   const zh = await t.read('README.zh-CN.md')
@@ -174,9 +191,26 @@ test('UTC snapshot counts own plans once and shows child plans and parent names'
   }
 })
 
+test('invalid MCP responses fail before writing any files', async t => {
+  const valid = envelope(fixture())
+  for (const rpc of [
+    null, { ...valid, jsonrpc: '1.0' }, { ...valid, id: '1' },
+    { ...valid, error: { code: -32603, message: 'Internal error' } },
+    { ...valid, result: null }, { ...valid, result: { contents: {} } },
+    { ...valid, result: { contents: [] } },
+    { ...valid, result: { contents: [{ uri: 'flyoon://other', text: JSON.stringify(fixture()) }] } },
+    { ...valid, result: { contents: [{ uri, text: fixture() }] } },
+    { ...valid, result: { contents: [{ uri, text: '{' }] } },
+  ]) {
+    fetch.mock.mockImplementation(async () => Response.json(rpc))
+    assert.equal(await sync(t.dir), 1)
+    assert.deepEqual(await readdir(t.dir), [])
+  }
+})
+
 test('invalid catalogs fail before writing any files', async t => {
   async function reject(data, reason) {
-    fetch.mock.mockImplementation(async () => Response.json(data))
+    fetch.mock.mockImplementation(async () => Response.json(envelope(data)))
     assert.equal(await sync(t.dir), 1, reason)
     assert.deepEqual(await readdir(t.dir), [], reason)
   }
@@ -207,7 +241,7 @@ test('invalid catalogs fail before writing any files', async t => {
 
 test('HTTP errors, redirects and invalid responses return 1 without writing', async t => {
   for (const response of [
-    Response.json(fixture(), { status: 201 }), new Response(null, { status: 503 }),
+    Response.json(envelope(fixture()), { status: 201 }), new Response(null, { status: 503 }),
     Response.redirect('https://example.org', 307), new Response('{'),
   ]) {
     fetch.mock.mockImplementation(async () => response)

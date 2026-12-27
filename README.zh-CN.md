@@ -11,7 +11,8 @@
 - [指南与商家索引](https://flyoon.io/llms.txt)
 - [完整目录与商家信用手册](https://flyoon.io/llms-full.txt)
 - [搜索示例 · CN2 GIA VPS](https://flyoon.io/.well-known/search?q=CN2+GIA+VPS)
-- [实时目录 JSON](https://api.flyoon.io/api/v1/catalog-index)
+- [远程 MCP 配置指南](https://flyoon.io/docs/mcp)
+- [远程 MCP 端点](https://flyoon.io/mcp)
 - [Flyoon MCP 服务](https://github.com/flyoon-io/flyoon-mcp)
 
 ## 中国大陆优化线路与亚太网络线路

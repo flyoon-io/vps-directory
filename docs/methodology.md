@@ -1,6 +1,9 @@
 # How to read the Flyoon catalog · 数据口径
 
-Each sync reads one [public catalog index](https://api.flyoon.io/api/v1/catalog-index).
+Each sync uses `resources/read` to read `flyoon://catalog-index` from Flyoon’s
+[public Remote MCP endpoint](https://flyoon.io/mcp). See the
+[MCP Setup Guide](https://flyoon.io/en/docs/mcp).
+
 Flyoon collects and verifies the underlying information. This repository publishes
 a snapshot of those results. The snapshot date comes from `generated_at` in UTC.
 Individual records can have earlier `updated_at` times.

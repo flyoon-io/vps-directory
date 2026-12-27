@@ -4,7 +4,8 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
-const api = 'https://api.flyoon.io/api/v1/catalog-index'
+const mcpEndpoint = 'https://flyoon.io/mcp'
+const catalogUri = 'flyoon://catalog-index'
 const site = 'https://flyoon.io'
 const mcp = 'https://github.com/flyoon-io/flyoon-mcp'
 const telegram = 'https://t.me/FlyoonOfficial'
@@ -193,7 +194,8 @@ function readme({ generated_at, vendors, lines, regions }, zh) {
       `- [${t('Guide and profile index', '指南与商家索引')}](${site}/llms.txt)`,
       `- [${t('Full catalog and trust handbook', '完整目录与商家信用手册')}](${site}/llms-full.txt)`,
       `- [${t('Search example', '搜索示例')} · CN2 GIA VPS](${site}/.well-known/search?q=CN2+GIA+VPS)`,
-      `- [${t('Live catalog JSON', '实时目录 JSON')}](${api})`,
+      `- [${t('Remote MCP Setup Guide', '远程 MCP 配置指南')}](${site}${t('/en', '')}/docs/mcp)`,
+      `- [${t('Remote MCP endpoint', '远程 MCP 端点')}](${mcpEndpoint})`,
       `- [${t('Flyoon MCP Server', 'Flyoon MCP 服务')}](${mcp})`,
     ].join('\n'),
 
@@ -234,13 +236,28 @@ function readme({ generated_at, vendors, lines, regions }, zh) {
 
 export async function sync(out = root) {
   try {
-    const response = await globalThis.fetch(api, {
-      redirect: 'manual',
+    const response = await globalThis.fetch(mcpEndpoint, {
+      method: 'POST',
+      redirect: 'error',
       signal: AbortSignal.timeout(15_000),
-      headers: { Accept: 'application/json', 'User-Agent': 'flyoon-vps-directory-sync/1.0' },
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        'MCP-Protocol-Version': '2025-03-26',
+        'User-Agent': 'flyoon-vps-directory-sync/1.0',
+      },
+      body: JSON.stringify({
+        jsonrpc: '2.0', id: 1, method: 'resources/read', params: { uri: catalogUri },
+      }),
     })
     if (response.status !== 200) throw new Error(`Catalog returned HTTP ${response.status}`)
-    const data = catalog(await response.json())
+    const rpc = await response.json()
+    if (rpc?.jsonrpc !== '2.0' || rpc.id !== 1 || 'error' in rpc || !Array.isArray(rpc.result?.contents)) {
+      throw new Error('Invalid MCP resources/read response')
+    }
+    const content = rpc.result.contents.find(item => item?.uri === catalogUri)
+    if (typeof content?.text !== 'string') throw new Error(`Missing text for ${catalogUri}`)
+    const data = catalog(JSON.parse(content.text))
     const files = {
       'data/catalog-index.json': JSON.stringify(data, null, 2) + '\n',
       'data/vendors.csv': vendorCsv(data),

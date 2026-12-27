@@ -11,7 +11,8 @@
 - [Guide and profile index](https://flyoon.io/llms.txt)
 - [Full catalog and trust handbook](https://flyoon.io/llms-full.txt)
 - [Search example · CN2 GIA VPS](https://flyoon.io/.well-known/search?q=CN2+GIA+VPS)
-- [Live catalog JSON](https://api.flyoon.io/api/v1/catalog-index)
+- [Remote MCP Setup Guide](https://flyoon.io/en/docs/mcp)
+- [Remote MCP endpoint](https://flyoon.io/mcp)
 - [Flyoon MCP Server](https://github.com/flyoon-io/flyoon-mcp)
 
 ## China-Optimized & Asia-Pacific Network Lines
