@@ -1,5 +1,5 @@
 slug,name,founded_year,operating_years,parent_vendor_slug,parent_vendor_name,ownership_changed_5y,verified_rating_avg,verified_review_count,recent_incident_count_1y,active_plan_count,child_plan_count,min_monthly_usd,profile_url,llms_markdown_url
-666clouds,666Clouds（六六云）,2020,6,,,false,,0,0,60,0,2.48,https://flyoon.io/vendors/666clouds,https://flyoon.io/llms/vendors/666clouds
+666clouds,666Clouds（六六云）,2020,6,,,false,,0,0,59,0,6.24,https://flyoon.io/vendors/666clouds,https://flyoon.io/llms/vendors/666clouds
 akamai,Akamai Technologies,1998,28,,,false,,0,0,0,39,5.00,https://flyoon.io/vendors/akamai,https://flyoon.io/llms/vendors/akamai
 akkocloud,AkkoCloud,2019,7,,,false,,0,0,35,0,6.23,https://flyoon.io/vendors/akkocloud,https://flyoon.io/llms/vendors/akkocloud
 alphavps,AlphaVPS,2013,13,dainternational,DA International Group,false,,0,4,47,0,1.34,https://flyoon.io/vendors/alphavps,https://flyoon.io/llms/vendors/alphavps
@@ -20,7 +20,7 @@ digitalocean,DigitalOcean,2012,14,,,false,,0,50,31,0,4.00,https://flyoon.io/vend
 dmit,DMIT,2018,8,,,false,,0,14,91,0,149.90,https://flyoon.io/vendors/dmit,https://flyoon.io/llms/vendors/dmit
 edgecentres,Edge Centres,2021,5,,,false,,0,0,0,12,2.33,https://flyoon.io/vendors/edgecentres,https://flyoon.io/llms/vendors/edgecentres
 evoxt,Evoxt,2020,6,,,false,,0,9,33,0,2.99,https://flyoon.io/vendors/evoxt,https://flyoon.io/llms/vendors/evoxt
-extravm,ExtraVM,2014,12,,,false,,0,0,112,0,8.00,https://flyoon.io/vendors/extravm,https://flyoon.io/llms/vendors/extravm
+extravm,ExtraVM,2014,12,,,false,,0,0,112,0,5.00,https://flyoon.io/vendors/extravm,https://flyoon.io/llms/vendors/extravm
 frantech,FranTech Solutions,2010,16,,,false,,0,0,0,44,5.00,https://flyoon.io/vendors/frantech,https://flyoon.io/llms/vendors/frantech
 greencloud,GreenCloud,2013,13,,,false,,0,0,362,0,3.75,https://flyoon.io/vendors/greencloud,https://flyoon.io/llms/vendors/greencloud
 hetzner,Hetzner Cloud,1997,29,,,false,,0,10,37,0,5.34,https://flyoon.io/vendors/hetzner,https://flyoon.io/llms/vendors/hetzner
@@ -43,7 +43,7 @@ liteserver,LiteServer,2007,19,,,false,,0,6,45,0,3.03,https://flyoon.io/vendors/l
 misaka,Misaka,2017,9,,,false,,0,6,325,0,6.00,https://flyoon.io/vendors/misaka,https://flyoon.io/llms/vendors/misaka
 netcup,Netcup,2008,18,anexia,Anexia,false,,0,0,71,0,9.28,https://flyoon.io/vendors/netcup,https://flyoon.io/llms/vendors/netcup
 ovhcloud,OVHcloud,1999,27,,,false,,0,51,16,0,7.71,https://flyoon.io/vendors/ovhcloud,https://flyoon.io/llms/vendors/ovhcloud
-racknerd,RackNerd,2019,7,,,false,,0,61,25,0,1.83,https://flyoon.io/vendors/racknerd,https://flyoon.io/llms/vendors/racknerd
+racknerd,RackNerd,2019,7,,,false,,0,62,25,0,1.83,https://flyoon.io/vendors/racknerd,https://flyoon.io/llms/vendors/racknerd
 ramnode,RamNode,2012,14,inmotionhosting,InMotion Hosting,false,,0,3,27,0,2.00,https://flyoon.io/vendors/ramnode,https://flyoon.io/llms/vendors/ramnode
 rfchost,RFCHost,2014,12,,,false,,0,0,20,0,13.99,https://flyoon.io/vendors/rfchost,https://flyoon.io/llms/vendors/rfchost
 servarica,ServaRICA,2010,16,,,false,,0,0,45,0,4.00,https://flyoon.io/vendors/servarica,https://flyoon.io/llms/vendors/servarica
