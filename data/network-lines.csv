@@ -1,8 +1,8 @@
 line_key,slug,plan_count,in_stock_count,vendor_count,min_monthly_usd,guide_url,llms_markdown_url
 CN2_GIA,cn2-gia,176,21,10,4.49,https://flyoon.io/vps/cn2-gia,https://flyoon.io/llms/vps/cn2-gia
 9929,9929,91,37,10,3.07,https://flyoon.io/vps/9929,https://flyoon.io/llms/vps/9929
-CMIN2,cmin2,61,4,6,6.86,https://flyoon.io/vps/cmin2,https://flyoon.io/llms/vps/cmin2
-SOFTBANK,softbank,44,19,5,3.29,https://flyoon.io/vps/softbank,https://flyoon.io/llms/vps/softbank
+CMIN2,cmin2,61,5,6,6.86,https://flyoon.io/vps/cmin2,https://flyoon.io/llms/vps/cmin2
+SOFTBANK,softbank,44,20,5,3.29,https://flyoon.io/vps/softbank,https://flyoon.io/llms/vps/softbank
 IIJ,iij,38,12,4,2.21,https://flyoon.io/vps/iij,https://flyoon.io/llms/vps/iij
 DIRECT,direct,30,24,4,7.06,https://flyoon.io/vps/direct,https://flyoon.io/llms/vps/direct
 CMI,cmi,22,6,4,7.06,https://flyoon.io/vps/cmi,https://flyoon.io/llms/vps/cmi

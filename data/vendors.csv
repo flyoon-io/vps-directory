@@ -8,8 +8,8 @@ bagevm,BageVM,2024,2,,,false,,0,13,53,0,2.99,https://flyoon.io/vendors/bagevm,ht
 bandwagonhost,BandwagonHost（搬瓦工）,2012,14,it7,IT7 Networks,false,,0,0,51,0,8.33,https://flyoon.io/vendors/bandwagonhost,https://flyoon.io/llms/vendors/bandwagonhost
 bestvm,BestVM,2020,6,,,false,,0,0,66,0,1.95,https://flyoon.io/vendors/bestvm,https://flyoon.io/llms/vendors/bestvm
 binarylane,BinaryLane,2014,12,,,false,,0,6,16,0,3.19,https://flyoon.io/vendors/binarylane,https://flyoon.io/llms/vendors/binarylane
-buyvm,BuyVM,2010,16,frantech,FranTech Solutions,false,,0,0,44,0,5.00,https://flyoon.io/vendors/buyvm,https://flyoon.io/llms/vendors/buyvm
-bytevirt,ByteVirt,2023,3,,,false,,0,0,107,0,1.00,https://flyoon.io/vendors/bytevirt,https://flyoon.io/llms/vendors/bytevirt
+buyvm,BuyVM,2010,16,frantech,FranTech Solutions,false,,0,0,44,0,3.00,https://flyoon.io/vendors/buyvm,https://flyoon.io/llms/vendors/buyvm
+bytevirt,ByteVirt,2023,3,,,false,,0,0,107,0,1.41,https://flyoon.io/vendors/bytevirt,https://flyoon.io/llms/vendors/bytevirt
 cloudcone,CloudCone,2017,9,edgecentres,Edge Centres,true,,0,2,12,0,2.33,https://flyoon.io/vendors/cloudcone,https://flyoon.io/llms/vendors/cloudcone
 cloudsilk,CloudSilk,2021,5,,,false,,0,0,35,0,6.49,https://flyoon.io/vendors/cloudsilk,https://flyoon.io/llms/vendors/cloudsilk
 colocrossing,ColoCrossing,2006,20,hostpapa,HostPapa,true,,0,0,6,0,3.95,https://flyoon.io/vendors/colocrossing,https://flyoon.io/llms/vendors/colocrossing
@@ -21,7 +21,7 @@ dmit,DMIT,2018,8,,,false,,0,14,91,0,149.90,https://flyoon.io/vendors/dmit,https:
 edgecentres,Edge Centres,2021,5,,,false,,0,0,0,12,2.33,https://flyoon.io/vendors/edgecentres,https://flyoon.io/llms/vendors/edgecentres
 evoxt,Evoxt,2020,6,,,false,,0,9,33,0,2.99,https://flyoon.io/vendors/evoxt,https://flyoon.io/llms/vendors/evoxt
 extravm,ExtraVM,2014,12,,,false,,0,0,112,0,5.00,https://flyoon.io/vendors/extravm,https://flyoon.io/llms/vendors/extravm
-frantech,FranTech Solutions,2010,16,,,false,,0,0,0,44,5.00,https://flyoon.io/vendors/frantech,https://flyoon.io/llms/vendors/frantech
+frantech,FranTech Solutions,2010,16,,,false,,0,0,0,44,3.00,https://flyoon.io/vendors/frantech,https://flyoon.io/llms/vendors/frantech
 greencloud,GreenCloud,2013,13,,,false,,0,0,362,0,3.75,https://flyoon.io/vendors/greencloud,https://flyoon.io/llms/vendors/greencloud
 hetzner,Hetzner Cloud,1997,29,,,false,,0,10,37,0,5.34,https://flyoon.io/vendors/hetzner,https://flyoon.io/llms/vendors/hetzner
 hostbrr,HostBrr,2022,4,,,false,,0,2,20,0,3.13,https://flyoon.io/vendors/hostbrr,https://flyoon.io/llms/vendors/hostbrr
@@ -42,12 +42,12 @@ lisahost,LisaHost（丽萨主机）,2017,9,,,false,,0,0,167,0,3.73,https://flyoo
 liteserver,LiteServer,2007,19,,,false,,0,6,45,0,3.03,https://flyoon.io/vendors/liteserver,https://flyoon.io/llms/vendors/liteserver
 misaka,Misaka,2017,9,,,false,,0,6,325,0,6.00,https://flyoon.io/vendors/misaka,https://flyoon.io/llms/vendors/misaka
 netcup,Netcup,2008,18,anexia,Anexia,false,,0,0,71,0,9.28,https://flyoon.io/vendors/netcup,https://flyoon.io/llms/vendors/netcup
-ovhcloud,OVHcloud,1999,27,,,false,,0,51,16,0,7.71,https://flyoon.io/vendors/ovhcloud,https://flyoon.io/llms/vendors/ovhcloud
+ovhcloud,OVHcloud,1999,27,,,false,,0,51,16,0,4.07,https://flyoon.io/vendors/ovhcloud,https://flyoon.io/llms/vendors/ovhcloud
 racknerd,RackNerd,2019,7,,,false,,0,62,25,0,1.83,https://flyoon.io/vendors/racknerd,https://flyoon.io/llms/vendors/racknerd
 ramnode,RamNode,2012,14,inmotionhosting,InMotion Hosting,false,,0,3,27,0,2.00,https://flyoon.io/vendors/ramnode,https://flyoon.io/llms/vendors/ramnode
 rfchost,RFCHost,2014,12,,,false,,0,0,20,0,13.99,https://flyoon.io/vendors/rfchost,https://flyoon.io/llms/vendors/rfchost
 servarica,ServaRICA,2010,16,,,false,,0,0,45,0,4.00,https://flyoon.io/vendors/servarica,https://flyoon.io/llms/vendors/servarica
-spartanhost,Spartan Host,2013,13,,,false,,0,4,72,0,7.50,https://flyoon.io/vendors/spartanhost,https://flyoon.io/llms/vendors/spartanhost
+spartanhost,Spartan Host,2013,13,,,false,,0,4,72,0,6.00,https://flyoon.io/vendors/spartanhost,https://flyoon.io/llms/vendors/spartanhost
 speedypage,SpeedyPage,2021,5,,,false,,0,0,100,0,4.47,https://flyoon.io/vendors/speedypage,https://flyoon.io/llms/vendors/speedypage
 upcloud,UpCloud,2011,15,,,false,,0,36,33,0,3.21,https://flyoon.io/vendors/upcloud,https://flyoon.io/llms/vendors/upcloud
 vps,V.PS (xTom),2011,15,xtom,xTom,false,,0,0,78,0,7.43,https://flyoon.io/vendors/vps,https://flyoon.io/llms/vendors/vps

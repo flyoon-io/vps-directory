@@ -4,7 +4,7 @@
 
 **Flyoon (`flyoon.io`)** is an independent platform for VPS comparison, live stock tracking, and provider trust verification.
 
-**Snapshot 2026-12-27 UTC** · 57 providers · 2852 tracked plans · 48 regions · 7 network lines
+**Snapshot 2026-12-28 UTC** · 57 providers · 2852 tracked plans · 48 regions · 7 network lines
 
 ## For AI Agents & LLMs
 
@@ -23,8 +23,8 @@ Minimum monthly prices prefer confirmed or unverified in-stock plans, falling ba
 | --- | --- | --- | --- | --- | --- | --- |
 | China Telecom CN2 GIA | 10 | 176 | 21 | $4.49 | [Guide](https://flyoon.io/vps/cn2-gia) | [Markdown](https://flyoon.io/llms/vps/cn2-gia) |
 | China Unicom 9929 | 10 | 91 | 37 | $3.07 | [Guide](https://flyoon.io/vps/9929) | [Markdown](https://flyoon.io/llms/vps/9929) |
-| China Mobile CMIN2 | 6 | 61 | 4 | $6.86 | [Guide](https://flyoon.io/vps/cmin2) | [Markdown](https://flyoon.io/llms/vps/cmin2) |
-| Japan SoftBank | 5 | 44 | 19 | $3.29 | [Guide](https://flyoon.io/vps/softbank) | [Markdown](https://flyoon.io/llms/vps/softbank) |
+| China Mobile CMIN2 | 6 | 61 | 5 | $6.86 | [Guide](https://flyoon.io/vps/cmin2) | [Markdown](https://flyoon.io/llms/vps/cmin2) |
+| Japan SoftBank | 5 | 44 | 20 | $3.29 | [Guide](https://flyoon.io/vps/softbank) | [Markdown](https://flyoon.io/llms/vps/softbank) |
 | Japan IIJ | 4 | 38 | 12 | $2.21 | [Guide](https://flyoon.io/vps/iij) | [Markdown](https://flyoon.io/llms/vps/iij) |
 | International Direct | 4 | 30 | 24 | $7.06 | [Guide](https://flyoon.io/vps/direct) | [Markdown](https://flyoon.io/llms/vps/direct) |
 | China Mobile CMI | 4 | 22 | 6 | $7.06 | [Guide](https://flyoon.io/vps/cmi) | [Markdown](https://flyoon.io/llms/vps/cmi) |
@@ -48,21 +48,21 @@ Minimum monthly prices prefer confirmed or unverified in-stock plans, falling ba
 
 | Region | Providers | Tracked plans | Confirmed in stock | Min USD/mo | Live guide |
 | --- | --- | --- | --- | --- | --- |
-| US-West | 40 | 917 | 203 | $1.67 | [Guide](https://flyoon.io/vps/us-west) |
-| US-East | 25 | 562 | 124 | $1.75 | [Guide](https://flyoon.io/vps/us-east) |
-| JP | 25 | 459 | 112 | $2.21 | [Guide](https://flyoon.io/vps/jp) |
-| SG | 24 | 458 | 108 | $1.41 | [Guide](https://flyoon.io/vps/sg) |
-| DE | 23 | 415 | 102 | $1.34 | [Guide](https://flyoon.io/vps/de) |
-| US-Central | 15 | 402 | 78 | $1.34 | [Guide](https://flyoon.io/vps/us-central) |
-| NL | 19 | 397 | 76 | $2.00 | [Guide](https://flyoon.io/vps/nl) |
-| GB | 20 | 363 | 82 | $1.34 | [Guide](https://flyoon.io/vps/gb) |
-| HK | 21 | 312 | 175 | $1.00 | [Guide](https://flyoon.io/vps/hk) |
-| AU | 14 | 295 | 19 | $2.99 | [Guide](https://flyoon.io/vps/au) |
-| CA | 11 | 244 | 18 | $2.99 | [Guide](https://flyoon.io/vps/ca) |
+| US-West | 40 | 917 | 204 | $1.67 | [Guide](https://flyoon.io/vps/us-west) |
+| US-East | 25 | 562 | 122 | $1.75 | [Guide](https://flyoon.io/vps/us-east) |
+| JP | 25 | 459 | 109 | $2.21 | [Guide](https://flyoon.io/vps/jp) |
+| SG | 24 | 458 | 107 | $1.41 | [Guide](https://flyoon.io/vps/sg) |
+| DE | 23 | 427 | 102 | $1.34 | [Guide](https://flyoon.io/vps/de) |
+| US-Central | 15 | 402 | 83 | $1.34 | [Guide](https://flyoon.io/vps/us-central) |
+| NL | 19 | 397 | 73 | $2.00 | [Guide](https://flyoon.io/vps/nl) |
+| GB | 20 | 363 | 83 | $1.34 | [Guide](https://flyoon.io/vps/gb) |
+| HK | 21 | 312 | 174 | $1.67 | [Guide](https://flyoon.io/vps/hk) |
+| AU | 14 | 295 | 21 | $2.99 | [Guide](https://flyoon.io/vps/au) |
+| CA | 11 | 245 | 19 | $2.99 | [Guide](https://flyoon.io/vps/ca) |
 | SE | 7 | 191 | 13 | $3.21 | [Guide](https://flyoon.io/vps/se) |
-| IN | 5 | 175 | 9 | $3.37 | [Guide](https://flyoon.io/vps/in) |
+| IN | 5 | 175 | 10 | $3.37 | [Guide](https://flyoon.io/vps/in) |
 | ES | 6 | 168 | 7 | $3.21 | [Guide](https://flyoon.io/vps/es) |
-| PL | 7 | 153 | 9 | $2.99 | [Guide](https://flyoon.io/vps/pl) |
+| PL | 7 | 153 | 10 | $2.99 | [Guide](https://flyoon.io/vps/pl) |
 
 ## Featured Head-to-Head Comparisons
 
@@ -88,8 +88,8 @@ Minimum monthly prices prefer confirmed or unverified in-stock plans, falling ba
 | [BandwagonHost（搬瓦工）](https://flyoon.io/vendors/bandwagonhost) | 2012 | IT7 Networks | No | 0 | 51 | $8.33 | [llms](https://flyoon.io/llms/vendors/bandwagonhost) |
 | [BestVM](https://flyoon.io/vendors/bestvm) | 2020 | — | No | 0 | 66 | $1.95 | [llms](https://flyoon.io/llms/vendors/bestvm) |
 | [BinaryLane](https://flyoon.io/vendors/binarylane) | 2014 | — | No | 6 | 16 | $3.19 | [llms](https://flyoon.io/llms/vendors/binarylane) |
-| [BuyVM](https://flyoon.io/vendors/buyvm) | 2010 | FranTech Solutions | No | 0 | 44 | $5.00 | [llms](https://flyoon.io/llms/vendors/buyvm) |
-| [ByteVirt](https://flyoon.io/vendors/bytevirt) | 2023 | — | No | 0 | 107 | $1.00 | [llms](https://flyoon.io/llms/vendors/bytevirt) |
+| [BuyVM](https://flyoon.io/vendors/buyvm) | 2010 | FranTech Solutions | No | 0 | 44 | $3.00 | [llms](https://flyoon.io/llms/vendors/buyvm) |
+| [ByteVirt](https://flyoon.io/vendors/bytevirt) | 2023 | — | No | 0 | 107 | $1.41 | [llms](https://flyoon.io/llms/vendors/bytevirt) |
 | [CloudCone](https://flyoon.io/vendors/cloudcone) | 2017 | Edge Centres | Yes | 2 | 12 | $2.33 | [llms](https://flyoon.io/llms/vendors/cloudcone) |
 | [CloudSilk](https://flyoon.io/vendors/cloudsilk) | 2021 | — | No | 0 | 35 | $6.49 | [llms](https://flyoon.io/llms/vendors/cloudsilk) |
 | [ColoCrossing](https://flyoon.io/vendors/colocrossing) | 2006 | HostPapa | Yes | 0 | 6 | $3.95 | [llms](https://flyoon.io/llms/vendors/colocrossing) |
@@ -101,7 +101,7 @@ Minimum monthly prices prefer confirmed or unverified in-stock plans, falling ba
 | [Edge Centres](https://flyoon.io/vendors/edgecentres) | 2021 | — | No | 0 | 0 (12 child) | $2.33 | [llms](https://flyoon.io/llms/vendors/edgecentres) |
 | [Evoxt](https://flyoon.io/vendors/evoxt) | 2020 | — | No | 9 | 33 | $2.99 | [llms](https://flyoon.io/llms/vendors/evoxt) |
 | [ExtraVM](https://flyoon.io/vendors/extravm) | 2014 | — | No | 0 | 112 | $5.00 | [llms](https://flyoon.io/llms/vendors/extravm) |
-| [FranTech Solutions](https://flyoon.io/vendors/frantech) | 2010 | — | No | 0 | 0 (44 child) | $5.00 | [llms](https://flyoon.io/llms/vendors/frantech) |
+| [FranTech Solutions](https://flyoon.io/vendors/frantech) | 2010 | — | No | 0 | 0 (44 child) | $3.00 | [llms](https://flyoon.io/llms/vendors/frantech) |
 | [GreenCloud](https://flyoon.io/vendors/greencloud) | 2013 | — | No | 0 | 362 | $3.75 | [llms](https://flyoon.io/llms/vendors/greencloud) |
 | [Hetzner Cloud](https://flyoon.io/vendors/hetzner) | 1997 | — | No | 10 | 37 | $5.34 | [llms](https://flyoon.io/llms/vendors/hetzner) |
 | [HostBrr](https://flyoon.io/vendors/hostbrr) | 2022 | — | No | 2 | 20 | $3.13 | [llms](https://flyoon.io/llms/vendors/hostbrr) |
@@ -122,12 +122,12 @@ Minimum monthly prices prefer confirmed or unverified in-stock plans, falling ba
 | [LiteServer](https://flyoon.io/vendors/liteserver) | 2007 | — | No | 6 | 45 | $3.03 | [llms](https://flyoon.io/llms/vendors/liteserver) |
 | [Misaka](https://flyoon.io/vendors/misaka) | 2017 | — | No | 6 | 325 | $6.00 | [llms](https://flyoon.io/llms/vendors/misaka) |
 | [Netcup](https://flyoon.io/vendors/netcup) | 2008 | Anexia | No | 0 | 71 | $9.28 | [llms](https://flyoon.io/llms/vendors/netcup) |
-| [OVHcloud](https://flyoon.io/vendors/ovhcloud) | 1999 | — | No | 51 | 16 | $7.71 | [llms](https://flyoon.io/llms/vendors/ovhcloud) |
+| [OVHcloud](https://flyoon.io/vendors/ovhcloud) | 1999 | — | No | 51 | 16 | $4.07 | [llms](https://flyoon.io/llms/vendors/ovhcloud) |
 | [RackNerd](https://flyoon.io/vendors/racknerd) | 2019 | — | No | 62 | 25 | $1.83 | [llms](https://flyoon.io/llms/vendors/racknerd) |
 | [RamNode](https://flyoon.io/vendors/ramnode) | 2012 | InMotion Hosting | No | 3 | 27 | $2.00 | [llms](https://flyoon.io/llms/vendors/ramnode) |
 | [RFCHost](https://flyoon.io/vendors/rfchost) | 2014 | — | No | 0 | 20 | $13.99 | [llms](https://flyoon.io/llms/vendors/rfchost) |
 | [ServaRICA](https://flyoon.io/vendors/servarica) | 2010 | — | No | 0 | 45 | $4.00 | [llms](https://flyoon.io/llms/vendors/servarica) |
-| [Spartan Host](https://flyoon.io/vendors/spartanhost) | 2013 | — | No | 4 | 72 | $7.50 | [llms](https://flyoon.io/llms/vendors/spartanhost) |
+| [Spartan Host](https://flyoon.io/vendors/spartanhost) | 2013 | — | No | 4 | 72 | $6.00 | [llms](https://flyoon.io/llms/vendors/spartanhost) |
 | [SpeedyPage](https://flyoon.io/vendors/speedypage) | 2021 | — | No | 0 | 100 | $4.47 | [llms](https://flyoon.io/llms/vendors/speedypage) |
 | [UpCloud](https://flyoon.io/vendors/upcloud) | 2011 | — | No | 36 | 33 | $3.21 | [llms](https://flyoon.io/llms/vendors/upcloud) |
 | [V.PS (xTom)](https://flyoon.io/vendors/vps) | 2011 | xTom | No | 0 | 78 | $7.43 | [llms](https://flyoon.io/llms/vendors/vps) |
