@@ -1,9 +1,8 @@
 line_key,slug,plan_count,in_stock_count,vendor_count,min_monthly_usd,guide_url,llms_markdown_url
-CN2_GIA,cn2-gia,196,26,13,6.23,https://flyoon.io/vps/cn2-gia,https://flyoon.io/llms/vps/cn2-gia
-9929,9929,96,34,11,3.07,https://flyoon.io/vps/9929,https://flyoon.io/llms/vps/9929
-CMIN2,cmin2,74,9,9,12.67,https://flyoon.io/vps/cmin2,https://flyoon.io/llms/vps/cmin2
-DIRECT,direct,54,39,6,7.07,https://flyoon.io/vps/direct,https://flyoon.io/llms/vps/direct
+CN2_GIA,cn2-gia,229,92,15,6.24,https://flyoon.io/vps/cn2-gia,https://flyoon.io/llms/vps/cn2-gia
+9929,9929,96,40,11,3.08,https://flyoon.io/vps/9929,https://flyoon.io/llms/vps/9929
+CMIN2,cmin2,74,18,9,9.67,https://flyoon.io/vps/cmin2,https://flyoon.io/llms/vps/cmin2
+DIRECT,direct,54,39,6,6.37,https://flyoon.io/vps/direct,https://flyoon.io/llms/vps/direct
 IIJ,iij,48,18,5,2.21,https://flyoon.io/vps/iij,https://flyoon.io/llms/vps/iij
-SOFTBANK,softbank,44,19,5,6.87,https://flyoon.io/vps/softbank,https://flyoon.io/llms/vps/softbank
-CMI,cmi,25,6,5,7.07,https://flyoon.io/vps/cmi,https://flyoon.io/llms/vps/cmi
-CN2,cn2,8,8,1,99.00,https://flyoon.io/vps/cn2,https://flyoon.io/llms/vps/cn2
+SOFTBANK,softbank,44,18,5,5.50,https://flyoon.io/vps/softbank,https://flyoon.io/llms/vps/softbank
+CMI,cmi,21,6,5,6.37,https://flyoon.io/vps/cmi,https://flyoon.io/llms/vps/cmi
