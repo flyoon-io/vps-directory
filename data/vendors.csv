@@ -8,7 +8,7 @@ bandwagonhost,BandwagonHost（搬瓦工）,2012,15,it7,IT7 Networks,false,,0,0,5
 bestvm,BestVM,2020,7,,,false,,0,0,47,0,1.95,https://flyoon.io/vendors/bestvm,https://flyoon.io/llms/vendors/bestvm
 binarylane,BinaryLane,2014,13,,,false,,0,6,16,0,3.18,https://flyoon.io/vendors/binarylane,https://flyoon.io/llms/vendors/binarylane
 buyvm,BuyVM,2010,17,frantech,FranTech Solutions,false,,0,1,44,0,3.00,https://flyoon.io/vendors/buyvm,https://flyoon.io/llms/vendors/buyvm
-bytevirt,ByteVirt,2023,4,,,false,,0,0,107,0,4.58,https://flyoon.io/vendors/bytevirt,https://flyoon.io/llms/vendors/bytevirt
+bytevirt,ByteVirt,2023,4,,,false,,0,0,107,0,3.33,https://flyoon.io/vendors/bytevirt,https://flyoon.io/llms/vendors/bytevirt
 cloudcone,CloudCone,2017,10,edgecentres,Edge Centres,true,,0,2,12,0,2.33,https://flyoon.io/vendors/cloudcone,https://flyoon.io/llms/vendors/cloudcone
 cloudsilk,CloudSilk,2021,6,,,false,,0,0,35,0,6.50,https://flyoon.io/vendors/cloudsilk,https://flyoon.io/llms/vendors/cloudsilk
 colocrossing,ColoCrossing,2006,21,hostpapa,HostPapa,true,,0,0,6,0,3.95,https://flyoon.io/vendors/colocrossing,https://flyoon.io/llms/vendors/colocrossing
@@ -17,10 +17,10 @@ contabo,Contabo,2003,24,,,false,,0,2,6,0,6.77,https://flyoon.io/vendors/contabo,
 cubecloud,CubeCloud（魔方云）,2016,11,,,false,,0,0,25,0,5.13,https://flyoon.io/vendors/cubecloud,https://flyoon.io/llms/vendors/cubecloud
 digitalocean,DigitalOcean,2012,15,,,false,,0,50,31,0,4.00,https://flyoon.io/vendors/digitalocean,https://flyoon.io/llms/vendors/digitalocean
 dmit,DMIT,2018,9,,,false,,0,15,91,0,149.90,https://flyoon.io/vendors/dmit,https://flyoon.io/llms/vendors/dmit
-dogyun,DogYun（狗云）,2019,8,,,false,,0,0,47,0,1.00,https://flyoon.io/vendors/dogyun,https://flyoon.io/llms/vendors/dogyun
-evoxt,Evoxt,2020,7,,,false,,0,15,33,0,2.99,https://flyoon.io/vendors/evoxt,https://flyoon.io/llms/vendors/evoxt
-extravm,ExtraVM,2014,13,,,false,,0,0,112,0,5.00,https://flyoon.io/vendors/extravm,https://flyoon.io/llms/vendors/extravm
-greencloud,GreenCloud,2013,14,,,false,,0,0,361,0,2.08,https://flyoon.io/vendors/greencloud,https://flyoon.io/llms/vendors/greencloud
+dogyun,DogYun（狗云）,2019,8,,,false,,0,0,47,0,4.38,https://flyoon.io/vendors/dogyun,https://flyoon.io/llms/vendors/dogyun
+evoxt,Evoxt,2020,7,,,false,,0,18,33,0,2.99,https://flyoon.io/vendors/evoxt,https://flyoon.io/llms/vendors/evoxt
+extravm,ExtraVM,2014,13,,,false,,0,0,112,0,8.00,https://flyoon.io/vendors/extravm,https://flyoon.io/llms/vendors/extravm
+greencloud,GreenCloud,2013,14,,,false,,0,0,361,0,6.00,https://flyoon.io/vendors/greencloud,https://flyoon.io/llms/vendors/greencloud
 hetzner,Hetzner Cloud,1997,30,,,false,,0,14,45,0,5.28,https://flyoon.io/vendors/hetzner,https://flyoon.io/llms/vendors/hetzner
 hostbrr,HostBrr,2022,5,,,false,,0,2,54,0,3.13,https://flyoon.io/vendors/hostbrr,https://flyoon.io/llms/vendors/hostbrr
 hostcram,HostCram,2015,12,,,false,,0,0,4,0,10.00,https://flyoon.io/vendors/hostcram,https://flyoon.io/llms/vendors/hostcram
@@ -39,15 +39,14 @@ justg,JustG,2019,8,,,false,,0,0,21,0,8.33,https://flyoon.io/vendors/justg,https:
 kdatacenter,Kdatacenter,2012,15,,,false,,0,0,18,0,10.00,https://flyoon.io/vendors/kdatacenter,https://flyoon.io/llms/vendors/kdatacenter
 layerstack,LayerStack,2017,10,,,false,,0,0,35,0,12.00,https://flyoon.io/vendors/layerstack,https://flyoon.io/llms/vendors/layerstack
 linode,Linode (Akamai),2003,24,akamai,Akamai Technologies,true,,0,49,39,0,5.00,https://flyoon.io/vendors/linode,https://flyoon.io/llms/vendors/linode
-lisahost,LisaHost（丽萨主机）,2017,10,,,false,,0,0,167,0,3.36,https://flyoon.io/vendors/lisahost,https://flyoon.io/llms/vendors/lisahost
 liteserver,LiteServer,2007,20,,,false,,0,6,45,0,3.00,https://flyoon.io/vendors/liteserver,https://flyoon.io/llms/vendors/liteserver
 misaka,Misaka,2017,10,,,false,,0,6,325,0,6.00,https://flyoon.io/vendors/misaka,https://flyoon.io/llms/vendors/misaka
 netcup,Netcup,2008,19,anexia,Anexia,false,,0,0,71,0,9.19,https://flyoon.io/vendors/netcup,https://flyoon.io/llms/vendors/netcup
-ovhcloud,OVHcloud,1999,28,,,false,,0,52,16,0,7.63,https://flyoon.io/vendors/ovhcloud,https://flyoon.io/llms/vendors/ovhcloud
-racknerd,RackNerd,2019,8,,,false,,0,77,25,0,1.57,https://flyoon.io/vendors/racknerd,https://flyoon.io/llms/vendors/racknerd
+ovhcloud,OVHcloud,1999,28,,,false,,0,52,16,0,4.03,https://flyoon.io/vendors/ovhcloud,https://flyoon.io/llms/vendors/ovhcloud
+racknerd,RackNerd,2019,8,,,false,,0,80,25,0,1.57,https://flyoon.io/vendors/racknerd,https://flyoon.io/llms/vendors/racknerd
 ramnode,RamNode,2012,15,inmotionhosting,InMotion Hosting,false,,0,3,27,0,2.00,https://flyoon.io/vendors/ramnode,https://flyoon.io/llms/vendors/ramnode
 rfchost,RFCHost,2014,13,,,false,,0,0,73,0,4.79,https://flyoon.io/vendors/rfchost,https://flyoon.io/llms/vendors/rfchost
-sakuravps,Sakura VPS（樱花互联）,1996,31,,,false,,0,3,21,0,3.63,https://flyoon.io/vendors/sakuravps,https://flyoon.io/llms/vendors/sakuravps
+sakuravps,Sakura VPS（樱花互联）,1996,31,,,false,,0,5,21,0,3.63,https://flyoon.io/vendors/sakuravps,https://flyoon.io/llms/vendors/sakuravps
 servarica,ServaRICA,2010,17,,,false,,0,0,45,0,4.00,https://flyoon.io/vendors/servarica,https://flyoon.io/llms/vendors/servarica
 serverfield,Serverfield,2008,19,,,false,,0,0,22,0,5.99,https://flyoon.io/vendors/serverfield,https://flyoon.io/llms/vendors/serverfield
 serverwala,Serverwala,2015,12,,,false,,0,0,28,0,6.00,https://flyoon.io/vendors/serverwala,https://flyoon.io/llms/vendors/serverwala
